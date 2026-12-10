@@ -1,0 +1,23 @@
+{
+    "app":  "PC Pulse",
+    "version":  "1.1.0",
+    "date":  "2026-12-10",
+    "download":  "download/PCPulse-Setup-1.1.0.exe",
+    "sha256":  "d77d10698e39c2b768d63109763b374aa249beefb98ff94abc7c9bce930c3059",
+    "size":  2597376,
+    "page":  "./",
+    "support":  "",
+    "notes":  [
+                  "Advanced: block-everything mode with an Always-allow list, \"What Windows needs\" switch and a 60-second safety check",
+                  "\"Tried to connect\": see which apps were stopped, and allow them in one click",
+                  "Windows services by name (Delivery Optimization, Windows Update…), blockable one by one",
+                  "Data saver: hold back update downloads (stops Delivery Optimization and Edge\u0027s updater, which ignore \"metered\")",
+                  "Save \u0026 restore settings; reinstalling PC Pulse offers to bring them back",
+                  "Uninstalling puts back everything PC Pulse changed (metered networks, update sharing, block-everything mode)",
+                  "Device name and model on the Overview and About pages",
+                  "Closing the window keeps PC Pulse in the notification area; right-click its icon › Exit to close it",
+                  "The uninstaller removes its whole folder when Uninstall.exe is double-clicked",
+                  "Looks for a new version once a day and updates in one click (you can switch the check off on the About page)",
+                  "A clearer setup window, which opens PC Pulse by itself when it finishes"
+              ]
+}

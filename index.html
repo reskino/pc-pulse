@@ -73,17 +73,17 @@
     <img src="img/logo.png" alt="PC Pulse logo"><div><b>PC Pulse</b></div>
     <div class="sp"></div>
     <a class="n" href="#features">Features</a><a class="n" href="#privacy">Privacy</a><a class="n" href="#faq">FAQ</a>
-    <a class="btn primary" href="download/PCPulse-Setup-1.1.0.exe" style="padding:9px 16px;font-size:14.5px;margin-left:18px">Download</a>
+    <a class="btn primary" href="download/PCPulse-Setup-1.2.0.exe" style="padding:9px 16px;font-size:14.5px;margin-left:18px">Download</a>
   </nav>
 
   <header class="hero">
     <h1>See what's eating your<br><em>data, space and speed</em></h1>
     <p class="lead">PC Pulse shows you — in plain words — which apps are using your internet data, filling your disk, slowing your PC and starting with Windows. Then fix it in one click.</p>
     <div class="cta">
-      <a class="btn primary" href="download/PCPulse-Setup-1.1.0.exe">⬇&nbsp; Download for Windows</a>
+      <a class="btn primary" href="download/PCPulse-Setup-1.2.0.exe">⬇&nbsp; Download for Windows</a>
       <a class="btn" href="#features">See what it does</a>
     </div>
-    <div class="fine">Version 1.1.0 · 2.5 MB · Windows 10 &amp; 11 (64-bit) · No account needed</div>
+    <div class="fine">Version 1.2.0 · 2.5 MB · Windows 10 &amp; 11 (64-bit) · No account needed</div>
     <div class="frame"><img class="shot" src="img/pp-overview-1440.png" alt="PC Pulse overview: processor, memory, storage and internet at a glance"></div>
   </header>
 
@@ -91,7 +91,7 @@
     <div class="callout">
       <div class="ico">📱</div>
       <div><h3>On a phone hotspot? Know exactly where your bundle went.</h3>
-      <p>PC Pulse spots when you're on a phone hotspot and shows which apps are spending your mobile data — live and for today, this week and this month. Block the greedy ones, or switch on Data saver to hold back Windows, Edge and Store update downloads.</p></div>
+      <p>PC Pulse spots when you're on a phone hotspot and shows which apps are spending your mobile data — live and for today, this week and this month. Block the greedy ones, or switch on Data saver to hold back Windows, Edge and Store update downloads. Your hotspot settings stay with your hotspot: back on your home Wi-Fi, PC Pulse switches to that network's own settings by itself.</p></div>
     </div>
   </section>
 
@@ -106,9 +106,40 @@
           <li>Data used by app, per Wi-Fi, cable or phone hotspot</li>
           <li>Block any app — or a single Windows service — from the internet, and allow it again in one click</li>
           <li>Data saver: hold back Windows, Edge and Store update downloads on mobile data</li>
+          <li>Click any app for the details: every copy that's running and every connection it has</li>
         </ul>
       </div>
       <img class="shot" src="img/pp-internet-1440.png" alt="PC Pulse Internet page: live download and upload per app">
+    </div>
+
+    <div class="feat rev">
+      <img class="shot" src="img/pp-details-1440.png" alt="PC Pulse Details: every running copy of an app and every connection, with a warning about a download that never stops">
+      <div class="txt">
+        <div class="tag">New in 1.2 · Details</div>
+        <h3>What exactly is that app doing?</h3>
+        <p class="sub" style="font-size:17px">Some programs run many copies of themselves under one name. Click one in the Internet list and PC Pulse shows each copy — what it is, where it lives and what started it — and every connection it has.</p>
+        <ul>
+          <li>Each copy's speed, the ports it serves, and when it was started</li>
+          <li>Every connection: who's on the other end, how long it has been open, how much it moved</li>
+          <li>A plain warning when one connection keeps downloading for hours — so nothing quietly eats your data</li>
+          <li>End just one copy, without closing the rest; passwords in its settings are never shown</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <div class="tag">New in 1.2 · Every network its own settings</div>
+        <h3>Hotspot settings stay with the hotspot</h3>
+        <p class="sub" style="font-size:17px">Hold back updates and block greedy apps on your phone's hotspot — and get everything back the moment you're on your home Wi-Fi. Each network remembers its own settings, and PC Pulse switches between them by itself.</p>
+        <ul>
+          <li>Data saver, blocked apps and block-everything mode are remembered for each network</li>
+          <li>A new hotspot starts with your hotspot settings; a new Wi-Fi starts with everything off</li>
+          <li>Block an app on one network only, or on every network</li>
+          <li>A small notice by the clock tells you what changed when you switch network</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/pp-networks-1440.png" alt="PC Pulse Data saver: these settings belong to the phone hotspot, with the settings of other networks">
     </div>
 
     <div class="feat rev">
@@ -197,6 +228,7 @@
     <details><summary>Will cleanup delete my files?</summary><p>No. It only clears temporary files, Windows Update leftovers, crash reports, browser caches (you stay signed in) and — only if you tick it — the Recycle Bin. Your documents, photos, videos and downloads are never touched.</p></details>
     <details><summary>Where do the data-usage numbers come from?</summary><p>From Windows itself — the same records as Settings › Network › Data usage — plus Windows' live network events for the "right now" view. Windows saves its records about once an hour, so the last hour can take a little while to appear.</p></details>
     <details><summary>I closed the window — is PC Pulse still running?</summary><p>Yes. Closing the window tucks PC Pulse into the notification area by the clock, so your blocks and data records keep working. Click its icon to open it again, or right-click it and choose <b>Exit PC Pulse</b> to stop it.</p></details>
+    <details><summary>I set things up on my hotspot. Will they follow me home?</summary><p>No. Each network keeps its own settings — Data saver, blocked apps and block-everything mode. When you connect to another network, PC Pulse puts that network's settings in place by itself and tells you what changed. A hotspot you've never used starts with your hotspot settings; any other new network starts with everything off. To block an app everywhere, tick <b>Block it on every network</b>.</p></details>
     <details><summary>Could block-everything mode cut me off?</summary><p>It's built so it can't. When you switch it on, PC Pulse asks you to press <b>Keep it</b>; if you don't within 60 seconds — say your browser stopped working — everything goes back as it was by itself. You can switch it off at any time, and uninstalling PC Pulse switches it off too.</p></details>
     <details><summary>I reinstalled Windows or PC Pulse. Do I have to set it all up again?</summary><p>No. PC Pulse keeps a copy of your blocked apps, Always-allow list and Data saver choices and offers to put them back when it opens. You can also save a copy to a file and restore it on another PC.</p></details>
     <details><summary>How do I get new versions?</summary><p>PC Pulse looks for a new version once a day. When there is one, it tells you, shows what's new and updates in one click — your settings and blocks stay. It only asks this page for the newest version number; nothing about you or your PC is sent, and you can switch the check off on the About page. You can also download the newest version here at any time and install it over the old one.</p></details>
@@ -213,8 +245,8 @@
     <img src="img/logo.png" alt="">
     <h2 style="margin-top:16px">Give your PC a check-up</h2>
     <p class="sub" style="margin:0 auto 22px">Two minutes from now you'll know what's using your data, your space and your speed.</p>
-    <a class="btn primary" href="download/PCPulse-Setup-1.1.0.exe">⬇&nbsp; Download PC Pulse for Windows</a>
-    <div class="fine" style="margin-top:12px">Version 1.1.0 · 2.5 MB</div>
+    <a class="btn primary" href="download/PCPulse-Setup-1.2.0.exe">⬇&nbsp; Download PC Pulse for Windows</a>
+    <div class="fine" style="margin-top:12px">Version 1.2.0 · 2.5 MB</div>
     <div class="support" data-support hidden>
       <p><b>Enjoying PC Pulse?</b> If it saved you data, space or time, you can support the project with a coffee. It helps keep PC Pulse improving.</p>
       <a class="btn coffee" href="#support">☕&nbsp;Buy me a coffee</a>

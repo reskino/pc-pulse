@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>See which apps eat your internet data, disk space and speed — and fix it in one click.</b><br>
-  For Windows 10 and 11 · Version 1.1.0 · 2.5 MB download
+  For Windows 10 and 11 · Version 1.2.0 · 2.5 MB download
 </p>
 
 <p align="center">
-  <a href="https://reskino.github.io/pc-pulse/download/PCPulse-Setup-1.1.0.exe"><b>⬇ Download PC Pulse 1.1.0</b></a> &nbsp;·&nbsp;
+  <a href="https://reskino.github.io/pc-pulse/download/PCPulse-Setup-1.2.0.exe"><b>⬇ Download PC Pulse 1.2.0</b></a> &nbsp;·&nbsp;
   <a href="https://reskino.github.io/pc-pulse/">Web page</a> &nbsp;·&nbsp;
   <a href="https://skinopro.com">skinopro.com</a>
 </p>
@@ -28,6 +28,16 @@ every Wi-Fi, cable or phone hotspot. On a phone hotspot it warns you that you're
 from the internet, or switch on Data saver to hold back Windows, Edge and Store update downloads.
 
 ![Internet: live speed and data used per app](img/pp-internet-1440.png)
+
+**🔍 Details: what exactly is that app doing?** (new in 1.2)
+Click any app to see every copy of it that's running (what it is, its folder, what started it), each one's speed, and
+every connection with how long it has been open. A plain warning shows when one connection keeps downloading for hours.
+
+![Details: every copy and every connection](img/pp-details-1440.png)
+
+**📶 Every network its own settings.** (new in 1.2)
+Data saver, blocked apps and block-everything mode are remembered for each Wi-Fi, cable or hotspot, and PC Pulse
+switches between them by itself: hotspot settings stay with the hotspot, your home Wi-Fi keeps its own.
 
 **🛡 Block everything, except the apps you choose.**
 In Advanced, only the apps on your Always-allow list can use the internet. PC Pulse ticks the apps you used in the
@@ -54,7 +64,7 @@ and everything can be switched back on.
 
 ## Installing
 
-1. Download **PCPulse-Setup-1.1.0.exe** and open it.
+1. Download **PCPulse-Setup-1.2.0.exe** and open it.
 2. If Windows shows **"Windows protected your PC"**, click **More info › Run anyway**. PC Pulse isn't signed with a
    paid certificate yet, so Windows doesn't recognise it.
 3. Click **Install**. PC Pulse opens by itself when setup finishes.

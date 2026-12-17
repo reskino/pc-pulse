@@ -1,23 +1,17 @@
 {
     "app":  "PC Pulse",
-    "version":  "1.1.0",
-    "date":  "2026-12-10",
-    "download":  "download/PCPulse-Setup-1.1.0.exe",
-    "sha256":  "2d4ae791fd7079478375d01f0ac36f8f6228167119832361fd433569ebeb4e6a",
-    "size":  2597376,
+    "version":  "1.2.0",
+    "date":  "2026-12-17",
+    "download":  "download/PCPulse-Setup-1.2.0.exe",
+    "sha256":  "c6c2bed515ac8380dab669811c41c4db5dd5b1383a59b3d00fdec03b83450cce",
+    "size":  2625024,
     "page":  "./",
     "support":  "",
     "notes":  [
-                  "Advanced: block-everything mode with an Always-allow list, \"What Windows needs\" switch and a 60-second safety check",
-                  "\"Tried to connect\": see which apps were stopped, and allow them in one click",
-                  "Windows services by name (Delivery Optimization, Windows Update…), blockable one by one",
-                  "Data saver: hold back update downloads (stops Delivery Optimization and Edge\u0027s updater, which ignore \"metered\")",
-                  "Save \u0026 restore settings; reinstalling PC Pulse offers to bring them back",
-                  "Uninstalling puts back everything PC Pulse changed (metered networks, update sharing, block-everything mode)",
-                  "Device name and model on the Overview and About pages",
-                  "Closing the window keeps PC Pulse in the notification area; right-click its icon › Exit to close it",
-                  "The uninstaller removes its whole folder when Uninstall.exe is double-clicked",
-                  "Looks for a new version once a day and updates in one click (you can switch the check off on the About page)",
-                  "A clearer setup window, which opens PC Pulse by itself when it finishes"
+                  "Details for any app on the Internet page: every running copy (which script or program it is, its folder, what started it and when, the ports it serves), each one\u0027s speed, and every connection with how long it has been open",
+                  "Warnings in plain words: one connection downloading non-stop for hours, or an app downloading only to hand it to itself on this PC",
+                  "Settings per network: Data saver, blocked apps and block-everything mode are remembered for each Wi-Fi, cable or hotspot and switch by themselves when you change network",
+                  "A new phone hotspot starts with your last hotspot\u0027s settings; block an app on one network only or on every network",
+                  "End one copy of a program without closing the others; passwords and tokens in command lines are never shown"
               ]
 }

@@ -73,17 +73,17 @@
     <img src="img/logo.png" alt="PC Pulse logo"><div><b>PC Pulse</b></div>
     <div class="sp"></div>
     <a class="n" href="#features">Features</a><a class="n" href="#privacy">Privacy</a><a class="n" href="#faq">FAQ</a>
-    <a class="btn primary" href="download/PCPulse-Setup-1.2.0.exe" style="padding:9px 16px;font-size:14.5px;margin-left:18px">Download</a>
+    <a class="btn primary" href="download/PCPulse-Setup-1.3.0.exe" style="padding:9px 16px;font-size:14.5px;margin-left:18px">Download</a>
   </nav>
 
   <header class="hero">
     <h1>See what's eating your<br><em>data, space and speed</em></h1>
     <p class="lead">PC Pulse shows you — in plain words — which apps are using your internet data, filling your disk, slowing your PC and starting with Windows. Then fix it in one click.</p>
     <div class="cta">
-      <a class="btn primary" href="download/PCPulse-Setup-1.2.0.exe">⬇&nbsp; Download for Windows</a>
+      <a class="btn primary" href="download/PCPulse-Setup-1.3.0.exe">⬇&nbsp; Download for Windows</a>
       <a class="btn" href="#features">See what it does</a>
     </div>
-    <div class="fine">Version 1.2.0 · 2.5 MB · Windows 10 &amp; 11 (64-bit) · No account needed</div>
+    <div class="fine">Version 1.3.0 · 2.5 MB · Windows 10 &amp; 11 (64-bit) · No account needed</div>
     <div class="frame"><img class="shot" src="img/pp-overview-1440.png" alt="PC Pulse overview: processor, memory, storage and internet at a glance"></div>
   </header>
 
@@ -159,16 +159,31 @@
 
     <div class="feat">
       <div class="txt">
+        <div class="tag">Storage · new in 1.3</div>
+        <h3>Find out what's really filling your disk</h3>
+        <p class="sub" style="font-size:17px">Most people have no idea what's taking their space. The Space check explains it in plain words, including the big things Windows hides, and shows what's safe to clear.</p>
+        <ul>
+          <li>Finds the oversized page file, the hibernation file, an old copy of Windows, restore points and runaway logs</li>
+          <li>Finds Linux and Docker disks, virtual phones, AI models, developer downloads, unfinished downloads and app leftovers</li>
+          <li>Every item says what it is and whether something may still need it: <b>Safe to clear</b>, <b>Check first</b>, <b>Your files</b> or <b>Leave it</b></li>
+          <li>Safe items clear in one click, or all at once. Sizes are the real space on disk</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/pp-space-1440.png" alt="PC Pulse Space check: what's using the Windows drive by kind, with hidden Windows files explained and what's safe to clear">
+    </div>
+
+    <div class="feat rev">
+      <img class="shot" src="img/pp-storage-1440.png" alt="PC Pulse Storage page: cleanup and what's taking space">
+      <div class="txt">
         <div class="tag">Storage</div>
         <h3>Free up gigabytes in one click</h3>
-        <p class="sub" style="font-size:17px">Clear temporary files, update leftovers, crash reports and browser caches safely — then see exactly which folders are taking your space, biggest first.</p>
+        <p class="sub" style="font-size:17px">Clear temporary files, update leftovers, crash reports and browser caches safely, then dig into any folder, biggest first.</p>
         <ul>
-          <li>Only junk is cleared — your documents, photos and downloads are never touched</li>
-          <li>Folder finder measures your drive in seconds and lets you dig in</li>
+          <li>Only junk is cleared; your documents, photos and downloads are never touched</li>
+          <li>Temporary files a running program still uses are left alone</li>
           <li>Open any folder, or move things to the Recycle Bin so you can undo</li>
         </ul>
       </div>
-      <img class="shot" src="img/pp-storage-1440.png" alt="PC Pulse Storage page: cleanup and what's taking space">
     </div>
 
     <div class="feat rev">
@@ -226,6 +241,7 @@
     <details><summary>Why does PC Pulse ask for administrator permission?</summary><p>Windows only lets administrators watch network traffic per app and change firewall and startup settings. Without it, PC Pulse still works but shows your PC's total internet speed instead of per-app speeds.</p></details>
     <details><summary>Windows says "Windows protected your PC". Is it safe?</summary><p>That's SmartScreen being careful with a new program it hasn't seen many times yet. Click <b>More info</b> and then <b>Run anyway</b>. The installer and app come straight from Skinopro.</p></details>
     <details><summary>Will cleanup delete my files?</summary><p>No. It only clears temporary files, Windows Update leftovers, crash reports, browser caches (you stay signed in) and — only if you tick it — the Recycle Bin. Your documents, photos, videos and downloads are never touched.</p></details>
+    <details><summary>The Space check says "Check first". What does that mean?</summary><p>Something on your PC may still rely on it, so PC Pulse doesn't clear it in one click. An AI model, for example, may be used by a program that runs offline; a Linux system or Docker holds its own files and databases. The item explains what it is and how to remove it properly. <b>Safe to clear</b> items are caches and leftovers that nothing needs or that refill by themselves.</p></details>
     <details><summary>Where do the data-usage numbers come from?</summary><p>From Windows itself — the same records as Settings › Network › Data usage — plus Windows' live network events for the "right now" view. Windows saves its records about once an hour, so the last hour can take a little while to appear.</p></details>
     <details><summary>I closed the window — is PC Pulse still running?</summary><p>Yes. Closing the window tucks PC Pulse into the notification area by the clock, so your blocks and data records keep working. Click its icon to open it again, or right-click it and choose <b>Exit PC Pulse</b> to stop it.</p></details>
     <details><summary>I set things up on my hotspot. Will they follow me home?</summary><p>No. Each network keeps its own settings — Data saver, blocked apps and block-everything mode. When you connect to another network, PC Pulse puts that network's settings in place by itself and tells you what changed. A hotspot you've never used starts with your hotspot settings; any other new network starts with everything off. To block an app everywhere, tick <b>Block it on every network</b>.</p></details>
@@ -245,8 +261,8 @@
     <img src="img/logo.png" alt="">
     <h2 style="margin-top:16px">Give your PC a check-up</h2>
     <p class="sub" style="margin:0 auto 22px">Two minutes from now you'll know what's using your data, your space and your speed.</p>
-    <a class="btn primary" href="download/PCPulse-Setup-1.2.0.exe">⬇&nbsp; Download PC Pulse for Windows</a>
-    <div class="fine" style="margin-top:12px">Version 1.2.0 · 2.5 MB</div>
+    <a class="btn primary" href="download/PCPulse-Setup-1.3.0.exe">⬇&nbsp; Download PC Pulse for Windows</a>
+    <div class="fine" style="margin-top:12px">Version 1.3.0 · 2.5 MB</div>
     <div class="support" data-support hidden>
       <p><b>Enjoying PC Pulse?</b> If it saved you data, space or time, you can support the project with a coffee. It helps keep PC Pulse improving.</p>
       <a class="btn coffee" href="#support">☕&nbsp;Buy me a coffee</a>

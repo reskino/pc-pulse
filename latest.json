@@ -1,17 +1,19 @@
 {
     "app":  "PC Pulse",
-    "version":  "1.2.0",
-    "date":  "2026-12-17",
-    "download":  "download/PCPulse-Setup-1.2.0.exe",
-    "sha256":  "c6c2bed515ac8380dab669811c41c4db5dd5b1383a59b3d00fdec03b83450cce",
-    "size":  2625024,
+    "version":  "1.3.0",
+    "date":  "2026-12-18",
+    "download":  "download/PCPulse-Setup-1.3.0.exe",
+    "sha256":  "dbf8ae0308838e80ba27a45cdbfe6a50662596f70a5464d202d79f1d11f35e8d",
+    "size":  2664960,
     "page":  "./",
     "support":  "",
     "notes":  [
-                  "Details for any app on the Internet page: every running copy (which script or program it is, its folder, what started it and when, the ports it serves), each one\u0027s speed, and every connection with how long it has been open",
-                  "Warnings in plain words: one connection downloading non-stop for hours, or an app downloading only to hand it to itself on this PC",
-                  "Settings per network: Data saver, blocked apps and block-everything mode are remembered for each Wi-Fi, cable or hotspot and switch by themselves when you change network",
-                  "A new phone hotspot starts with your last hotspot\u0027s settings; block an app on one network only or on every network",
-                  "End one copy of a program without closing the others; passwords and tokens in command lines are never shown"
+                  "Space check on the Storage page: what\u0027s using your Windows drive, in plain words, with a bar that shows it by kind",
+                  "Finds what Windows hides: an oversized page file (and sets a sensible size), the hibernation file, an old copy of Windows, restore points, crash dumps, update leftovers and runaway setup logs",
+                  "Finds Linux (WSL) and Docker disks, Android virtual phones and game players, virtual machines, and developer and AI downloads (npm, pip, Gradle, Hugging Face and Ollama models and more), one AI model at a time",
+                  "Finds leftovers: unfinished downloads, driver installers, broken Python package copies, Store apps that are no longer installed, and the packages of JavaScript projects you haven\u0027t touched in months (projects that are running are left out)",
+                  "Each finding says whether something may still rely on it; safe ones clear in one click, or all at once",
+                  "Real sizes on disk: compressed files count what they really use, online-only OneDrive files count nothing",
+                  "Cleanup now keeps temporary files changed in the last 2 days, so programs that are running keep their working files"
               ]
 }

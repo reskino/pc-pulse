@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>See which apps eat your internet data, disk space and speed — and fix it in one click.</b><br>
-  For Windows 10 and 11 · Version 1.2.0 · 2.5 MB download
+  For Windows 10 and 11 · Version 1.3.0 · 2.5 MB download
 </p>
 
 <p align="center">
-  <a href="https://reskino.github.io/pc-pulse/download/PCPulse-Setup-1.2.0.exe"><b>⬇ Download PC Pulse 1.2.0</b></a> &nbsp;·&nbsp;
+  <a href="https://reskino.github.io/pc-pulse/download/PCPulse-Setup-1.3.0.exe"><b>⬇ Download PC Pulse 1.3.0</b></a> &nbsp;·&nbsp;
   <a href="https://reskino.github.io/pc-pulse/">Web page</a> &nbsp;·&nbsp;
   <a href="https://skinopro.com">skinopro.com</a>
 </p>
@@ -46,6 +46,13 @@ itself back off. "Tried to connect" shows which apps were stopped, with an Allow
 
 ![Advanced: block-everything mode](img/pp-advanced-1440.png)
 
+**🗂 Space check: what's really filling your disk (new in 1.3).** Everything big on the Windows drive, explained in
+plain words, including what Windows hides: the page file, the hibernation file, old copies of Windows, restore points,
+Linux and Docker disks, virtual phones, AI models, developer downloads, unfinished downloads and app leftovers. Each item
+says whether something may still need it (Safe to clear, Check first, Your files, Leave it); safe ones clear in one click.
+
+![Space check](img/pp-space-1440.png)
+
 **🗂 Storage: free up gigabytes safely.** Clear temporary files, Windows Update leftovers, crash reports and browser
 caches in one click, then see which folders take your space, biggest first. Your documents, photos and downloads are
 never touched, and anything you remove goes to the Recycle Bin.
@@ -64,7 +71,7 @@ and everything can be switched back on.
 
 ## Installing
 
-1. Download **PCPulse-Setup-1.2.0.exe** and open it.
+1. Download **PCPulse-Setup-1.3.0.exe** and open it.
 2. If Windows shows **"Windows protected your PC"**, click **More info › Run anyway**. PC Pulse isn't signed with a
    paid certificate yet, so Windows doesn't recognise it.
 3. Click **Install**. PC Pulse opens by itself when setup finishes.
